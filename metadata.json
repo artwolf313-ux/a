@@ -1,0 +1,8 @@
+{
+  "name": "YouTube Live Monitor",
+  "description": "An advanced YouTube channel monitoring and automated recording management dashboard with AI-powered stream analysis and membership cookie support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
